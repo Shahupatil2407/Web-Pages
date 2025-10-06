@@ -30,7 +30,7 @@ const About = () => {
         "Creative designer focused on user-centered design and Material UI expertise.",
     },
     {
-      name: "Alex Rodriguez",
+      name: "Shahu Patil",
       role: "Full Stack Developer",
       avatar: "👨‍💼",
       description:
